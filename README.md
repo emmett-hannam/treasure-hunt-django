@@ -4,7 +4,7 @@ A full-stack **Django** web application where users create, browse, and complete
 treasure/scavenger hunts. Built as a team project for UVA's **CS 3240 (Advanced Software Development)**
 in Fall 2023 and deployed to Heroku.
 
-> 👥 Team project (group of ~4). · 🗓️ Originally built Sep–Nov 2023. · ☁️ Deployed on Heroku with PostgreSQL.
+> 👥 Five-person team project. · 🗓️ Originally built Sep–Nov 2023. · ☁️ Deployed on Heroku with PostgreSQL.
 >
 > 📦 *Archival import (2026): re-published from the original course repo as a portfolio piece. Imported as a
 > single squashed commit (backdated to the project's end) rather than the full classroom history, and all
@@ -67,7 +67,18 @@ This repo was scrubbed of all credentials before publishing. To run it for real 
 - **Google OAuth client ID/secret** — these were configured through the Django admin (`django-allauth`),
   not committed here; the bundled SQLite database was intentionally excluded.
 
+## Team (UVA CS 3240, Fall 2023)
+
+A collaborative course project by a five-person team (original repo: `uva-cs3240-f23/project-a-18`):
+
+- **Emmett Hannam** ([@Emangrinder](https://github.com/Emangrinder))
+- **Hanna Chong** ([@hanna-chong](https://github.com/hanna-chong))
+- **Robert Gay** ([@robertgay3](https://github.com/robertgay3))
+- **Jack Haddad**
+- **Clara Xin** ([@clara-xin](https://github.com/clara-xin))
+
+The implementation reflects the whole team's work across the semester's sprints.
+
 ## Notes
 
-This was a collaborative course project; the implementation reflects the whole team's work. It's archived
-here as a portfolio piece, not maintained as a live product.
+Archived here as a portfolio piece, not maintained as a live product.
